@@ -1,0 +1,10 @@
+1920x1080: both chapter maps fit, arrows slide both ways, and locked levels remain locked
+1024x768: both chapter maps fit, arrows slide both ways, and locked levels remain locked
+2560x1080: both chapter maps fit, arrows slide both ways, and locked levels remain locked
+Solving level 01 saves progress, opens 02 and persists across component reload
+Duplicate sunflower identity stays distinct in the tray, inspector, drag and board
+1920x1080: all eight waiting plants and ten-level HUD fit
+1024x768: all eight waiting plants and ten-level HUD fit
+2560x1080: all eight waiting plants and ten-level HUD fit
+Finale has independent 2 sunflowers and 3 daisies, satisfies 18/18 requirements and returns to the ten-star chapter map
+Completed chapter survives reload and the original V1 prototype save stays untouched

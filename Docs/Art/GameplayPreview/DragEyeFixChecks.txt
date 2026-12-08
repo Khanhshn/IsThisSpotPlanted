@@ -1,0 +1,1 @@
+Passed: cactus and sunflower select corrected single-pupil drag frames; daisy and all waiting/released poses keep the original atlas.

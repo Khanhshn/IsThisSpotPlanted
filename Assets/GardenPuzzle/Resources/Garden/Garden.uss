@@ -1,0 +1,79 @@
+.game-viewport { flex-grow: 1; background-color: #f7f0de; }
+.game-viewport > .unity-scroll-view__content-viewport > .unity-scroll-view__content-container { flex-grow: 1; }
+.screen { flex-grow: 1; min-width: 1100px; min-height: 860px; background-color: #f7f0de; color: #454535; padding: 20px 28px 24px; font-size: 16px; }
+.header { flex-direction: row; align-items: center; justify-content: space-between; margin-bottom: 16px; height: 48px; flex-shrink: 0; }
+.title { font-size: 32px; -unity-font-style: bold; color: #54694c; }
+.eyebrow { color: #7c8065; font-size: 11px; -unity-font-style: bold; margin-right: 10px; }
+.toolbar { flex-direction: row; align-items: center; }
+.button { background-color: #fffbef; border-width: 2px; border-color: #a5a589; border-radius: 10px; padding: 9px 15px; margin: 0 0 0 8px; color: #454535; -unity-font-style: bold; font-size: 14px; }
+.button:hover { background-color: #e5eccf; border-color: #657854; }
+.button:active { translate: 0 2px; }
+.button:disabled { opacity: 0.45; }
+.primary { background-color: #758d63; border-color: #586e48; color: #fffdf2; }
+.primary:hover { background-color: #627c50; }
+.level-strip { flex-direction: row; align-items: center; margin-bottom: 12px; height: 38px; flex-shrink: 0; }
+.level-chip { width: 34px; height: 32px; border-radius: 9px; margin: 0 6px 0 0; background-color: #ebe5ce; border-width: 1px; border-color: #c2b89c; color: #55573e; -unity-font-style: bold; font-size: 12px; }
+.level-chip:hover { background-color: #f5d99c; }
+.level-chip.active { background-color: #efce8c; border-width: 2px; border-color: #9d8658; }
+.level-chip:disabled { opacity: 0.3; }
+.level-title { font-size: 18px; -unity-font-style: bold; margin-left: 14px; }
+.garden-area { flex-grow: 1; min-height: 430px; align-items: center; justify-content: center; background-color: #dfe8c8; border-radius: 28px; padding: 12px; border-width: 2px; border-color: #c6d4ab; }
+.compass { font-size: 11px; color: #758362; -unity-font-style: bold; margin-bottom: 10px; }
+.board { border-width: 3px; border-color: #a79c7c; border-radius: 20px; background-color: #e5d7b8; }
+.cell { border-width: 2px; border-color: #b7a58c; border-radius: 15px; background-color: #f0dbc7; align-items: center; justify-content: center; }
+.cell.soil-0 { background-color: #f0dbc7; }
+.cell.soil-1 { background-color: #eadacb; }
+.cell.soil-2 { background-color: #ecd4cc; }
+.cell.soil-3 { background-color: #e6ddc6; }
+.cell:hover { border-color: #6e7958; }
+.cell.selected { border-width: 3px; border-color: #647951; }
+.cell.target { border-color: #c47e8a; border-width: 3px; }
+.cell.sun { background-color: #f5dfab; }
+.cell.shade { background-color: #c7d7c1; }
+.cell.water { background-color: #b0d3d4; border-color: #82abae; }
+.cell.fertilizer { background-color: #d1b6a0; border-color: #ad8f73; }
+.cell.rocks { background-color: #cdcec3; border-color: #a3a698; }
+.cell.layer { border-color: #648d86; border-width: 4px; }
+.cell-name { position: absolute; bottom: 3px; left: 2px; right: 2px; -unity-text-align: middle-center; font-size: 11px; -unity-font-style: bold; }
+.environment-symbol { font-size: 25px; -unity-font-style: bold; }
+.environment-name { font-size: 11px; margin-top: 4px; }
+.layers { flex-direction: row; flex-wrap: wrap; justify-content: center; margin-top: 12px; flex-shrink: 0; }
+.layer-chip { border-radius: 10px; margin: 0 5px 0 0; padding: 5px 11px; color: #617252; background-color: #eff2dc; border-width: 1px; border-color: #bdcba8; font-size: 12px; }
+.layer-chip.active { background-color: #7e966a; color: #fffdf2; }
+.footer { flex-direction: row; align-items: stretch; margin-top: 16px; height: 260px; flex-shrink: 0; }
+.inspector { width: 340px; flex-shrink: 0; background-color: #fffbef; border-width: 2px; border-color: #c9bda0; border-radius: 5px 16px 16px 5px; padding: 12px 16px; margin-right: 16px; }
+.inspector-top { flex-direction: row; align-items: center; height: 62px; flex-shrink: 0; }
+.plant-name { font-size: 24px; -unity-font-style: bold; }
+.quote { font-size: 13px; -unity-font-style: italic; white-space: normal; color: #7c795f; margin: 4px 0 10px; flex-shrink: 0; }
+.requests { flex-grow: 1; min-height: 40px; }
+.requirement { background-color: #eee9d7; border-width: 1px; border-color: #dfd6bc; border-radius: 8px; padding: 8px 10px; margin: 0 0 6px; color: #555640; font-size: 13px; white-space: normal; -unity-text-align: middle-left; flex-shrink: 0; }
+.requirement.happy { background-color: #dfebd2; border-color: #bccda7; }
+.requirement.unhappy { background-color: #f3ded1; border-color: #dfbca8; }
+.tray { flex-grow: 1; min-width: 350px; background-color: #ece4cc; border-width: 2px; border-color: #d5c9a8; border-radius: 16px; padding: 13px; margin-right: 16px; }
+.dock-title { color: #7b7a5d; font-size: 11px; -unity-font-style: bold; margin-bottom: 8px; }
+.tray-cards { flex-direction: row; flex-wrap: wrap; align-content: center; justify-content: center; flex-grow: 1; }
+.plant-card { width: 88px; height: 90px; align-items: center; justify-content: center; background-color: #fff9e7; border-width: 1px; border-color: #c9bd9b; border-radius: 12px; margin: 4px; flex-shrink: 0; }
+.plant-card:hover { background-color: #fffef6; border-color: #82916a; }
+.plant-card.selected { border-color: #71845b; border-width: 3px; }
+.plant-card.placed { background-color: #e2e6cb; }
+.plant-caption { font-size: 12px; -unity-font-style: bold; }
+.notebook { width: 252px; flex-shrink: 0; background-color: #fff9e7; border-width: 2px; border-color: #b7a886; border-right-width: 7px; border-bottom-width: 6px; border-radius: 8px 16px 16px 8px; padding: 15px 16px 10px 28px; }
+.book-ring { position: absolute; left: -9px; width: 22px; height: 9px; border-radius: 5px; border-width: 2px; border-color: #a49b82; background-color: #d8d3bd; }
+.book-heading { font-size: 23px; -unity-font-style: bold; margin-bottom: 10px; }
+.book-line { font-size: 14px; border-bottom-width: 1px; border-bottom-color: #ded6ba; padding-bottom: 5px; margin-bottom: 6px; }
+.book-progress { height: 7px; background-color: #e6dfc7; border-radius: 4px; margin: 3px 0 13px; }
+.book-progress-fill { height: 7px; background-color: #8fa878; border-radius: 4px; }
+.notebook .button { margin: 0; padding: 9px; }
+.book-status { font-size: 11px; color: #858066; -unity-text-align: middle-center; margin-top: 7px; }
+.drag-ghost { position: absolute; width: 100px; height: 115px; background-color: #fff9e7; border-width: 2px; border-color: #71845b; border-radius: 18px; opacity: 0.93; }
+.modal-backdrop { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-color: rgba(68,75,52,0.42); align-items: center; justify-content: center; }
+.modal, .paper-menu { background-color: #fffae9; border-width: 2px; border-color: #b8aa89; border-right-width: 6px; border-bottom-width: 8px; border-radius: 12px 24px 24px 12px; padding: 32px; align-items: center; }
+.modal { width: 540px; }
+.modal-title { font-size: 27px; -unity-font-style: bold; white-space: normal; -unity-text-align: middle-center; margin-bottom: 15px; }
+.modal-text { font-size: 16px; white-space: normal; -unity-text-align: middle-center; margin-bottom: 22px; }
+.paper-menu { width: 500px; }
+.menu-title { font-size: 55px; -unity-font-style: bold; -unity-text-align: middle-center; color: #62774e; margin: 10px 0; }
+.menu-friends { flex-direction: row; align-items: flex-end; justify-content: center; margin: 4px 0; }
+.menu-subtitle { font-size: 13px; color: #858066; margin: 12px 0 22px; }
+.paper-menu > .button { width: 260px; margin: 0 0 10px; padding: 11px; }
+.menu-levels { flex-direction: row; margin-top: 16px; }

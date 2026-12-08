@@ -1,0 +1,276 @@
+{
+    "status": "failed",
+    "samples": [
+        {
+            "species": "gai",
+            "size": 94,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 5,
+            "minFoot": 132,
+            "maxFoot": 138
+        },
+        {
+            "species": "duong",
+            "size": 94,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 5,
+            "minFoot": 132,
+            "maxFoot": 138
+        },
+        {
+            "species": "cuc",
+            "size": 94,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 5,
+            "minFoot": 132,
+            "maxFoot": 137
+        },
+        {
+            "species": "xi",
+            "size": 94,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 5,
+            "minFoot": 132,
+            "maxFoot": 138
+        },
+        {
+            "species": "dau",
+            "size": 94,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 5,
+            "minFoot": 132,
+            "maxFoot": 138
+        },
+        {
+            "species": "oai",
+            "size": 94,
+            "closed": 2,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 5,
+            "minFoot": 132,
+            "maxFoot": 138
+        },
+        {
+            "species": "tulip",
+            "size": 94,
+            "closed": 2,
+            "opened": 2,
+            "frames": 301,
+            "maxStep": 3,
+            "minFoot": 130,
+            "maxFoot": 136
+        },
+        {
+            "species": "loa_ken",
+            "size": 94,
+            "closed": 2,
+            "opened": 2,
+            "frames": 301,
+            "maxStep": 3,
+            "minFoot": 130,
+            "maxFoot": 133
+        },
+        {
+            "species": "hoa_giay",
+            "size": 94,
+            "closed": 2,
+            "opened": 2,
+            "frames": 301,
+            "maxStep": 3,
+            "minFoot": 130,
+            "maxFoot": 135
+        },
+        {
+            "species": "gai",
+            "size": 116,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 6,
+            "minFoot": 337,
+            "maxFoot": 343
+        },
+        {
+            "species": "duong",
+            "size": 116,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 5,
+            "minFoot": 343,
+            "maxFoot": 349
+        },
+        {
+            "species": "cuc",
+            "size": 116,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 6,
+            "minFoot": 343,
+            "maxFoot": 349
+        },
+        {
+            "species": "xi",
+            "size": 116,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 6,
+            "minFoot": 343,
+            "maxFoot": 349
+        },
+        {
+            "species": "dau",
+            "size": 116,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 6,
+            "minFoot": 343,
+            "maxFoot": 349
+        },
+        {
+            "species": "oai",
+            "size": 116,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 6,
+            "minFoot": 343,
+            "maxFoot": 349
+        },
+        {
+            "species": "tulip",
+            "size": 116,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 4,
+            "minFoot": 343,
+            "maxFoot": 347
+        },
+        {
+            "species": "loa_ken",
+            "size": 116,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 1,
+            "minFoot": 343,
+            "maxFoot": 344
+        },
+        {
+            "species": "hoa_giay",
+            "size": 116,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 4,
+            "minFoot": 343,
+            "maxFoot": 347
+        },
+        {
+            "species": "gai",
+            "size": 128,
+            "closed": 2,
+            "opened": 2,
+            "frames": 301,
+            "maxStep": 7,
+            "minFoot": 544,
+            "maxFoot": 552
+        },
+        {
+            "species": "duong",
+            "size": 128,
+            "closed": 2,
+            "opened": 2,
+            "frames": 301,
+            "maxStep": 6,
+            "minFoot": 544,
+            "maxFoot": 551
+        },
+        {
+            "species": "cuc",
+            "size": 128,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 7,
+            "minFoot": 544,
+            "maxFoot": 551
+        },
+        {
+            "species": "xi",
+            "size": 128,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 6,
+            "minFoot": 544,
+            "maxFoot": 551
+        },
+        {
+            "species": "dau",
+            "size": 128,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 7,
+            "minFoot": 544,
+            "maxFoot": 552
+        },
+        {
+            "species": "oai",
+            "size": 128,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 7,
+            "minFoot": 544,
+            "maxFoot": 552
+        },
+        {
+            "species": "tulip",
+            "size": 128,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 4,
+            "minFoot": 541,
+            "maxFoot": 545
+        },
+        {
+            "species": "loa_ken",
+            "size": 128,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 4,
+            "minFoot": 544,
+            "maxFoot": 549
+        },
+        {
+            "species": "hoa_giay",
+            "size": 128,
+            "closed": 1,
+            "opened": 1,
+            "frames": 301,
+            "maxStep": 4,
+            "minFoot": 541,
+            "maxFoot": 549
+        }
+    ],
+    "error": ""
+}

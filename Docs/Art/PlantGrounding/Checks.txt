@@ -1,0 +1,32 @@
+gai: 0 expression contacts ground
+duong: 0 expression contacts ground
+cuc: 0 expression contacts ground
+xi: 0 expression contacts ground
+dau: 0 expression contacts ground
+oai: 0 expression contacts ground
+tulip: 0 expression contacts ground
+loa_ken: 0 expression contacts ground
+hoa_giay: 0 expression contacts ground
+gai: 1 expression contacts ground
+duong: 1 expression contacts ground
+cuc: 1 expression contacts ground
+xi: 1 expression contacts ground
+dau: 1 expression contacts ground
+oai: 1 expression contacts ground
+tulip: 1 expression contacts ground
+loa_ken: 1 expression contacts ground
+hoa_giay: 1 expression contacts ground
+gai: -1 expression contacts ground
+duong: -1 expression contacts ground
+cuc: -1 expression contacts ground
+xi: -1 expression contacts ground
+dau: -1 expression contacts ground
+oai: -1 expression contacts ground
+tulip: -1 expression contacts ground
+loa_ken: -1 expression contacts ground
+hoa_giay: -1 expression contacts ground
+All nine dragged poses share the same deliberate lift, including corrected single-pupil sprites
+Releasing the drag restores the ground contact of every expression
+All nine species keep contact while blinking and breathing around the root
+Happy drop reactions settle on the same ground after the bounded hop
+Unhappy drop reactions settle on the same ground

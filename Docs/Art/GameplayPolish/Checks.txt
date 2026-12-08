@@ -1,0 +1,17 @@
+Level 1: minimal panels, continuous grass, happy progress, thin borders only while dragging
+Level 2: minimal panels, continuous grass, happy progress, thin borders only while dragging
+Level 3: minimal panels, continuous grass, happy progress, thin borders only while dragging
+Level 4: connected shade and sun meet flush with hidden inner borders while dragging
+Level 4: minimal panels, continuous grass, happy progress, thin borders only while dragging
+Level 5: minimal panels, continuous grass, happy progress, thin borders only while dragging
+Level 6: connected shade and sun meet flush with hidden inner borders while dragging
+Level 6: minimal panels, continuous grass, happy progress, thin borders only while dragging
+Level 7: minimal panels, continuous grass, happy progress, thin borders only while dragging
+Level 8: minimal panels, continuous grass, happy progress, thin borders only while dragging
+Level 9: minimal panels, continuous grass, happy progress, thin borders only while dragging
+Level 10: minimal panels, continuous grass, happy progress, thin borders only while dragging
+All 18 requirements enable perfect confirmation
+1024x768: panels and waiting plants fit
+2560x1080: panels and waiting plants fit
+All five chapter species blink on the live clock with authored atlas baseline shifts compensated; happy closed-eye faces stay stable
+Corrected single-pupil sunflower and cactus drag sprites preserved

@@ -1,0 +1,9 @@
+# Waiting blink transition correction — 18 November 2026
+
+The previous ground-contact checks measured a selected pose's source pixels and transform, but did not read the rendered frame during the switch back to open eyes. A six-second rendered capture reproduced 3–7px frame steps with 27 samples: all nine species at 94, 116 and 128px waiting-tray sizes. `Before.json` retains that initial leaf-color probe.
+
+The atlas UV changed immediately while the UI Toolkit style transform used to offset its transparent padding was deferred. `PlantFrameImage` now submits source UV and the matching corrected rectangle in one mesh-generation callback. The physical animation transform has a fixed root pivot and no expression-dependent translation/origin change. Existing atlas images, expression choices, corrected drag pupils, reaction timing and opt-out remain intact.
+
+The final probe tracks the dark foot contour, independently reading the actual rendered pixels on a white background. A separate color probe is retained for diagnostics because shading in the cactus leaf can cross a green-color threshold without moving its outline. Every sample must observe both closing and reopening; a contour step above two pixels fails. Final `After.json` and `Report.json` passed all 27 combinations, with at most one pixel of raster-edge variation. Initial `Before.json` used the color probe, so its fields should not be treated as the identical contour metric.
+
+`transition-00.png` onward are actual Unity-rendered frames at sampled blink edges. Regenerate with **Garden Puzzle → Capture Blink Transitions** in Play Mode. Temporary UI, panel scaling, target texture and background setting are restored; readback textures are disposed. These captures include old species which are not currently authored in chapter Mia.

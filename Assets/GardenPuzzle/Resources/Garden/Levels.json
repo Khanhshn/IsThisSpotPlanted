@@ -1,0 +1,2670 @@
+{
+  "chapters": [
+    {
+      "id": "mia",
+      "title": "Khu vườn của Mia",
+      "mapArt": "MiaGardenMap-v1"
+    },
+    {
+      "id": "sue",
+      "title": "Hồ nhỏ của Sue",
+      "mapArt": "SuePondTrail-v1",
+      "backdropArt": "SuePondBackdrop-v2"
+    }
+  ],
+  "levels": [
+    {
+      "water": [],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [],
+      "shade": [],
+      "worms": [],
+      "id": "mia-01",
+      "chapterId": "mia",
+      "title": "Hai mầm hoa đầu tiên",
+      "width": 3,
+      "height": 2,
+      "introduction": "Mia chào đón hai người bạn. Hàng trên cùng là Bắc, hàng dưới cùng là Nam.",
+      "plants": [
+        {
+          "id": "duong-1",
+          "species": "duong",
+          "name": "Dương",
+          "quote": "Một chút nắng, thật nhiều niềm vui!",
+          "rules": [
+            {
+              "kind": "north",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "tulip-1",
+          "species": "tulip",
+          "name": "Tulip",
+          "quote": "Góc nhỏ của tớ cũng cần vừa ý.",
+          "rules": [
+            {
+              "kind": "south",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [],
+      "shade": [],
+      "worms": [],
+      "id": "mia-02",
+      "chapterId": "mia",
+      "title": "Cúc ghé thăm",
+      "width": 3,
+      "height": 2,
+      "introduction": "Hai ô đứng cạnh nhau khi chúng chung một cạnh. Nhấp từng cây để đọc yêu cầu.",
+      "plants": [
+        {
+          "id": "duong-1",
+          "species": "duong",
+          "name": "Dương",
+          "quote": "Một chút nắng, thật nhiều niềm vui!",
+          "rules": [
+            {
+              "kind": "north",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "tulip-1",
+          "species": "tulip",
+          "name": "Tulip",
+          "quote": "Góc nhỏ của tớ cũng cần vừa ý.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "duong-1",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "cuc-1",
+          "species": "cuc",
+          "name": "Cúc",
+          "quote": "Có bạn bên cạnh, ngày nào cũng nở hoa.",
+          "rules": [
+            {
+              "kind": "south",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [],
+      "shade": [],
+      "worms": [],
+      "id": "mia-03",
+      "chapterId": "mia",
+      "title": "Giống hoa, khác tính",
+      "width": 3,
+      "height": 2,
+      "introduction": "Nhìn phụ kiện để phân biệt các cây cùng loài. Dương nơ xanh và Dương cà vạt muốn hai góc khác nhau.",
+      "plants": [
+        {
+          "id": "duong-1",
+          "species": "duong",
+          "name": "Dương nơ xanh",
+          "quote": "Một chút nắng, thật nhiều niềm vui!",
+          "rules": [
+            {
+              "kind": "north",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "green-bow"
+        },
+        {
+          "id": "duong-2",
+          "species": "duong",
+          "name": "Dương cà vạt",
+          "quote": "Một chút nắng, thật nhiều niềm vui!",
+          "rules": [
+            {
+              "kind": "south",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "teal-tie"
+        },
+        {
+          "id": "cuc-1",
+          "species": "cuc",
+          "name": "Cúc nơ hồng",
+          "quote": "Có bạn bên cạnh, ngày nào cũng nở hoa.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "duong-1",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "pink-bow"
+        },
+        {
+          "id": "cuc-2",
+          "species": "cuc",
+          "name": "Cúc kẹp hoa",
+          "quote": "Có bạn bên cạnh, ngày nào cũng nở hoa.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "duong-2",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "flower-clip"
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 2
+        }
+      ],
+      "shade": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        }
+      ],
+      "worms": [],
+      "id": "mia-04",
+      "chapterId": "mia",
+      "title": "Nắng bên bờ ao",
+      "width": 3,
+      "height": 3,
+      "introduction": "Loa kèn đã đến. Màu cỏ sáng là nắng, cỏ tối hơn là bóng mát; nước làm ẩm những ô chung cạnh.",
+      "plants": [
+        {
+          "id": "duong-1",
+          "species": "duong",
+          "name": "Dương",
+          "quote": "Một chút nắng, thật nhiều niềm vui!",
+          "rules": [
+            {
+              "kind": "sun",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "tulip-1",
+          "species": "tulip",
+          "name": "Tulip",
+          "quote": "Góc nhỏ của tớ cũng cần vừa ý.",
+          "rules": [
+            {
+              "kind": "shade",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "loa_ken-1",
+          "species": "loa_ken",
+          "name": "Loa kèn",
+          "quote": "Tớ thích những buổi sáng dịu dàng.",
+          "rules": [
+            {
+              "kind": "near_water",
+              "target": "",
+              "radius": 1,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "cuc-1",
+          "species": "cuc",
+          "name": "Cúc",
+          "quote": "Có bạn bên cạnh, ngày nào cũng nở hoa.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "loa_ken-1",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "fertilizer": [],
+      "rocks": [
+        {
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "sun": [
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 2
+        }
+      ],
+      "shade": [],
+      "worms": [],
+      "id": "mia-05",
+      "chapterId": "mia",
+      "title": "Chùm hoa giấy hồng",
+      "width": 3,
+      "height": 3,
+      "introduction": "Hoa giấy thích khô ráo. Hai bạn Cúc có yêu cầu khác nhau; số trên cây giúp nhận ra từng bạn.",
+      "plants": [
+        {
+          "id": "duong-1",
+          "species": "duong",
+          "name": "Dương",
+          "quote": "Một chút nắng, thật nhiều niềm vui!",
+          "rules": [
+            {
+              "kind": "sun",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "tulip-1",
+          "species": "tulip",
+          "name": "Tulip",
+          "quote": "Góc nhỏ của tớ cũng cần vừa ý.",
+          "rules": [
+            {
+              "kind": "near_water",
+              "target": "",
+              "radius": 1,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "cuc-1",
+          "species": "cuc",
+          "name": "Cúc nơ hồng",
+          "quote": "Có bạn bên cạnh, ngày nào cũng nở hoa.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "tulip-1",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "pink-bow"
+        },
+        {
+          "id": "cuc-2",
+          "species": "cuc",
+          "name": "Cúc kẹp hoa",
+          "quote": "Có bạn bên cạnh, ngày nào cũng nở hoa.",
+          "rules": [
+            {
+              "kind": "far",
+              "target": "duong-1",
+              "radius": 0,
+              "minDistance": 2
+            }
+          ],
+          "accessory": "flower-clip"
+        },
+        {
+          "id": "hoa_giay-1",
+          "species": "hoa_giay",
+          "name": "Hoa giấy",
+          "quote": "Một góc vườn, một chùm sắc hồng.",
+          "rules": [
+            {
+              "kind": "avoid_water",
+              "target": "",
+              "radius": 1,
+              "minDistance": 0
+            },
+            {
+              "kind": "east",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 1
+        }
+      ],
+      "shade": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        }
+      ],
+      "worms": [],
+      "id": "mia-06",
+      "chapterId": "mia",
+      "title": "Hai tiếng kèn trắng",
+      "width": 3,
+      "height": 3,
+      "introduction": "Hai bạn loa kèn cùng loài nhưng mỗi bạn thích một nơi. Hoa giấy muốn một ô không có cây chung cạnh.",
+      "plants": [
+        {
+          "id": "loa_ken-1",
+          "species": "loa_ken",
+          "name": "Loa kèn nơ đỏ",
+          "quote": "Tớ thích những buổi sáng dịu dàng.",
+          "rules": [
+            {
+              "kind": "shade",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "north",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "red-bow"
+        },
+        {
+          "id": "loa_ken-2",
+          "species": "loa_ken",
+          "name": "Loa kèn nơ vàng",
+          "quote": "Tớ thích những buổi sáng dịu dàng.",
+          "rules": [
+            {
+              "kind": "near_water",
+              "target": "",
+              "radius": 1,
+              "minDistance": 0
+            },
+            {
+              "kind": "south",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "yellow-bow"
+        },
+        {
+          "id": "duong-1",
+          "species": "duong",
+          "name": "Dương",
+          "quote": "Một chút nắng, thật nhiều niềm vui!",
+          "rules": [
+            {
+              "kind": "sun",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "tulip-1",
+          "species": "tulip",
+          "name": "Tulip",
+          "quote": "Góc nhỏ của tớ cũng cần vừa ý.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "loa_ken-1",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "hoa_giay-1",
+          "species": "hoa_giay",
+          "name": "Hoa giấy",
+          "quote": "Một góc vườn, một chùm sắc hồng.",
+          "rules": [
+            {
+              "kind": "alone",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "avoid_water",
+              "target": "",
+              "radius": 1,
+              "minDistance": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 0
+        }
+      ],
+      "shade": [
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 2
+        }
+      ],
+      "worms": [
+        {
+          "a": {
+            "x": 1,
+            "y": 0
+          },
+          "b": {
+            "x": 1,
+            "y": 1
+          }
+        },
+        {
+          "a": {
+            "x": 1,
+            "y": 1
+          },
+          "b": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "a": {
+            "x": 2,
+            "y": 1
+          },
+          "b": {
+            "x": 2,
+            "y": 2
+          }
+        },
+        {
+          "a": {
+            "x": 2,
+            "y": 2
+          },
+          "b": {
+            "x": 3,
+            "y": 2
+          }
+        }
+      ],
+      "id": "mia-07",
+      "chapterId": "mia",
+      "title": "Người bạn dưới cỏ",
+      "width": 3,
+      "height": 3,
+      "introduction": "Giun nằm dọc các cạnh. Chỉ ô chung một đoạn cạnh với thân giun mới được tính là tiếp xúc.",
+      "plants": [
+        {
+          "id": "duong-1",
+          "species": "duong",
+          "name": "Dương nơ xanh",
+          "quote": "Một chút nắng, thật nhiều niềm vui!",
+          "rules": [
+            {
+              "kind": "sun",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "avoid_worm",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "green-bow"
+        },
+        {
+          "id": "duong-2",
+          "species": "duong",
+          "name": "Dương cà vạt",
+          "quote": "Một chút nắng, thật nhiều niềm vui!",
+          "rules": [
+            {
+              "kind": "north",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "nutrition",
+              "minNutrition": 3
+            }
+          ],
+          "accessory": "teal-tie"
+        },
+        {
+          "id": "tulip-1",
+          "species": "tulip",
+          "name": "Tulip",
+          "quote": "Góc nhỏ của tớ cũng cần vừa ý.",
+          "rules": [
+            {
+              "kind": "shade",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "cuc-1",
+          "species": "cuc",
+          "name": "Cúc",
+          "quote": "Có bạn bên cạnh, ngày nào cũng nở hoa.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "duong-2",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "loa_ken-1",
+          "species": "loa_ken",
+          "name": "Loa kèn",
+          "quote": "Tớ thích những buổi sáng dịu dàng.",
+          "rules": [
+            {
+              "kind": "nutrition",
+              "minNutrition": 3
+            },
+            {
+              "kind": "adjacent",
+              "target": "tulip-1",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "hoa_giay-1",
+          "species": "hoa_giay",
+          "name": "Hoa giấy",
+          "quote": "Một góc vườn, một chùm sắc hồng.",
+          "rules": [
+            {
+              "kind": "far",
+              "target": "loa_ken-1",
+              "radius": 0,
+              "minDistance": 2
+            },
+            {
+              "kind": "east",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "fertilizer": [
+        {
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "rocks": [
+        {
+          "x": 2,
+          "y": 1
+        }
+      ],
+      "sun": [
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 2
+        }
+      ],
+      "shade": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 2
+        }
+      ],
+      "worms": [],
+      "id": "mia-08",
+      "chapterId": "mia",
+      "title": "Bữa tiệc dinh dưỡng",
+      "width": 4,
+      "height": 3,
+      "introduction": "Đất nâu đậm là phân bón: dinh dưỡng trong một bước, mùi trong hai bước. Bước chỉ tính ngang và dọc.",
+      "plants": [
+        {
+          "id": "duong-1",
+          "species": "duong",
+          "name": "Dương",
+          "quote": "Một chút nắng, thật nhiều niềm vui!",
+          "rules": [
+            {
+              "kind": "sun",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "north",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "tulip-1",
+          "species": "tulip",
+          "name": "Tulip",
+          "quote": "Góc nhỏ của tớ cũng cần vừa ý.",
+          "rules": [
+            {
+              "kind": "nutrition",
+              "minNutrition": 1
+            }
+          ]
+        },
+        {
+          "id": "cuc-1",
+          "species": "cuc",
+          "name": "Cúc nơ hồng",
+          "quote": "Có bạn bên cạnh, ngày nào cũng nở hoa.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "tulip-1",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "pink-bow"
+        },
+        {
+          "id": "loa_ken-1",
+          "species": "loa_ken",
+          "name": "Loa kèn",
+          "quote": "Tớ thích những buổi sáng dịu dàng.",
+          "rules": [
+            {
+              "kind": "nutrition",
+              "minNutrition": 1
+            },
+            {
+              "kind": "south",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "cuc-2",
+          "species": "cuc",
+          "name": "Cúc kẹp hoa",
+          "quote": "Có bạn bên cạnh, ngày nào cũng nở hoa.",
+          "rules": [
+            {
+              "kind": "avoid_fertilizer",
+              "target": "",
+              "radius": 2,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "flower-clip"
+        },
+        {
+          "id": "hoa_giay-1",
+          "species": "hoa_giay",
+          "name": "Hoa giấy",
+          "quote": "Một góc vườn, một chùm sắc hồng.",
+          "rules": [
+            {
+              "kind": "sun",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "adjacent",
+              "target": "duong-1",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "fertilizer": [
+        {
+          "x": 2,
+          "y": 1
+        }
+      ],
+      "rocks": [
+        {
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "sun": [
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 2
+        }
+      ],
+      "shade": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 2
+        }
+      ],
+      "worms": [
+        {
+          "a": {
+            "x": 2,
+            "y": 0
+          },
+          "b": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "a": {
+            "x": 2,
+            "y": 1
+          },
+          "b": {
+            "x": 3,
+            "y": 1
+          }
+        },
+        {
+          "a": {
+            "x": 3,
+            "y": 1
+          },
+          "b": {
+            "x": 3,
+            "y": 2
+          }
+        },
+        {
+          "a": {
+            "x": 3,
+            "y": 2
+          },
+          "b": {
+            "x": 4,
+            "y": 2
+          }
+        }
+      ],
+      "id": "mia-09",
+      "chapterId": "mia",
+      "title": "Mỗi bạn một góc",
+      "width": 4,
+      "height": 3,
+      "introduction": "Kết hợp nắng, nước, giun và dinh dưỡng. Từng người bạn cần được trồng đúng theo yêu cầu riêng.",
+      "plants": [
+        {
+          "id": "duong-1",
+          "species": "duong",
+          "name": "Dương nơ xanh",
+          "quote": "Một chút nắng, thật nhiều niềm vui!",
+          "rules": [
+            {
+              "kind": "sun",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "north",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "green-bow"
+        },
+        {
+          "id": "duong-2",
+          "species": "duong",
+          "name": "Dương cà vạt",
+          "quote": "Một chút nắng, thật nhiều niềm vui!",
+          "rules": [
+            {
+              "kind": "sun",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "south",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "teal-tie"
+        },
+        {
+          "id": "tulip-1",
+          "species": "tulip",
+          "name": "Tulip",
+          "quote": "Góc nhỏ của tớ cũng cần vừa ý.",
+          "rules": [
+            {
+              "kind": "shade",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "near_water",
+              "target": "",
+              "radius": 1,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "loa_ken-1",
+          "species": "loa_ken",
+          "name": "Loa kèn",
+          "quote": "Tớ thích những buổi sáng dịu dàng.",
+          "rules": [
+            {
+              "kind": "nutrition",
+              "minNutrition": 3
+            }
+          ]
+        },
+        {
+          "id": "cuc-1",
+          "species": "cuc",
+          "name": "Cúc nơ hồng",
+          "quote": "Có bạn bên cạnh, ngày nào cũng nở hoa.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "duong-1",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "nutrition",
+              "minNutrition": 3
+            }
+          ],
+          "accessory": "pink-bow"
+        },
+        {
+          "id": "cuc-2",
+          "species": "cuc",
+          "name": "Cúc kẹp hoa",
+          "quote": "Có bạn bên cạnh, ngày nào cũng nở hoa.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "tulip-1",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "avoid_fertilizer",
+              "target": "",
+              "radius": 1,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "flower-clip"
+        },
+        {
+          "id": "hoa_giay-1",
+          "species": "hoa_giay",
+          "name": "Hoa giấy",
+          "quote": "Một góc vườn, một chùm sắc hồng.",
+          "rules": [
+            {
+              "kind": "far",
+              "target": "tulip-1",
+              "radius": 0,
+              "minDistance": 3
+            },
+            {
+              "kind": "nutrition",
+              "minNutrition": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "fertilizer": [
+        {
+          "x": 2,
+          "y": 1
+        }
+      ],
+      "rocks": [
+        {
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "sun": [
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 2
+        }
+      ],
+      "shade": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 2
+        }
+      ],
+      "worms": [
+        {
+          "a": {
+            "x": 2,
+            "y": 0
+          },
+          "b": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "a": {
+            "x": 2,
+            "y": 1
+          },
+          "b": {
+            "x": 2,
+            "y": 2
+          }
+        },
+        {
+          "a": {
+            "x": 2,
+            "y": 2
+          },
+          "b": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "a": {
+            "x": 1,
+            "y": 2
+          },
+          "b": {
+            "x": 1,
+            "y": 3
+          }
+        }
+      ],
+      "id": "mia-10",
+      "chapterId": "mia",
+      "title": "Ngày hội ở vườn Mia",
+      "width": 4,
+      "height": 3,
+      "introduction": "Hai Dương, ba Cúc và ba người bạn còn lại cùng dự hội. Đọc các số trên cây và giúp cả tám bạn hài lòng!",
+      "plants": [
+        {
+          "id": "duong-1",
+          "species": "duong",
+          "name": "Dương nơ xanh",
+          "quote": "Một chút nắng, thật nhiều niềm vui!",
+          "rules": [
+            {
+              "kind": "sun",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "north",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "green-bow"
+        },
+        {
+          "id": "duong-2",
+          "species": "duong",
+          "name": "Dương cà vạt",
+          "quote": "Một chút nắng, thật nhiều niềm vui!",
+          "rules": [
+            {
+              "kind": "sun",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "south",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "teal-tie"
+        },
+        {
+          "id": "cuc-1",
+          "species": "cuc",
+          "name": "Cúc nơ hồng",
+          "quote": "Có bạn bên cạnh, ngày nào cũng nở hoa.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "tulip-1",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "adjacent",
+              "target": "loa_ken-1",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "pink-bow"
+        },
+        {
+          "id": "cuc-2",
+          "species": "cuc",
+          "name": "Cúc kẹp hoa",
+          "quote": "Có bạn bên cạnh, ngày nào cũng nở hoa.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "duong-1",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "adjacent",
+              "target": "duong-2",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "flower-clip"
+        },
+        {
+          "id": "cuc-3",
+          "species": "cuc",
+          "name": "Cúc nơ tím",
+          "quote": "Có bạn bên cạnh, ngày nào cũng nở hoa.",
+          "rules": [
+            {
+              "kind": "near_water",
+              "target": "",
+              "radius": 1,
+              "minDistance": 0
+            },
+            {
+              "kind": "south",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ],
+          "accessory": "purple-bow"
+        },
+        {
+          "id": "tulip-1",
+          "species": "tulip",
+          "name": "Tulip",
+          "quote": "Góc nhỏ của tớ cũng cần vừa ý.",
+          "rules": [
+            {
+              "kind": "shade",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "north",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "near_water",
+              "target": "",
+              "radius": 1,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "loa_ken-1",
+          "species": "loa_ken",
+          "name": "Loa kèn",
+          "quote": "Tớ thích những buổi sáng dịu dàng.",
+          "rules": [
+            {
+              "kind": "nutrition",
+              "minNutrition": 3
+            },
+            {
+              "kind": "north",
+              "target": "",
+              "radius": 0,
+              "minDistance": 0
+            }
+          ]
+        },
+        {
+          "id": "hoa_giay-1",
+          "species": "hoa_giay",
+          "name": "Hoa giấy",
+          "quote": "Một góc vườn, một chùm sắc hồng.",
+          "rules": [
+            {
+              "kind": "far",
+              "target": "duong-1",
+              "radius": 0,
+              "minDistance": 3
+            },
+            {
+              "kind": "adjacent",
+              "target": "cuc-3",
+              "radius": 0,
+              "minDistance": 0
+            },
+            {
+              "kind": "nutrition",
+              "minNutrition": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        }
+      ],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [],
+      "shade": [],
+      "worms": [],
+      "id": "sue-01",
+      "chapterId": "sue",
+      "title": "Chuyến đò lá lily",
+      "width": 3,
+      "height": 2,
+      "introduction": "Thả lá lily xuống nước rồi đặt Lan ý lên lá.",
+      "plants": [
+        {
+          "id": "p",
+          "species": "lily_pad",
+          "name": "Lá lily",
+          "quote": "Lên đây, tớ chở bạn qua hồ!",
+          "rules": [
+            {
+              "kind": "supports_plant"
+            }
+          ],
+          "habitat": "pad"
+        },
+        {
+          "id": "l",
+          "species": "lan_y",
+          "name": "Lan ý",
+          "quote": "Có chỗ nghỉ yên, tớ sẽ nở hoa.",
+          "rules": [
+            {
+              "kind": "on_pad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        }
+      ],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [],
+      "shade": [],
+      "worms": [],
+      "id": "sue-02",
+      "chapterId": "sue",
+      "title": "Một bạn bơi cùng",
+      "width": 3,
+      "height": 2,
+      "introduction": "Hoa sen trồng trực tiếp trên nước. Kéo mép lá lily để nhấc cả hai cây.",
+      "plants": [
+        {
+          "id": "p",
+          "species": "lily_pad",
+          "name": "Lá lily",
+          "quote": "Lên đây, tớ chở bạn qua hồ!",
+          "rules": [
+            {
+              "kind": "east"
+            },
+            {
+              "kind": "supports_plant"
+            }
+          ],
+          "habitat": "pad"
+        },
+        {
+          "id": "c",
+          "species": "marsh_marigold",
+          "name": "Cúc vạn thọ đầm lầy",
+          "quote": "Tớ mang chút vàng đến bờ hồ.",
+          "rules": [
+            {
+              "kind": "on_pad"
+            }
+          ]
+        },
+        {
+          "id": "s",
+          "species": "lotus",
+          "name": "Sen",
+          "quote": "Tớ thích ngắm mây trôi trên mặt nước.",
+          "rules": [
+            {
+              "kind": "south"
+            },
+            {
+              "kind": "adjacent",
+              "target": "p"
+            }
+          ],
+          "habitat": "water"
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 2
+        }
+      ],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [],
+      "shade": [],
+      "worms": [],
+      "id": "sue-03",
+      "chapterId": "sue",
+      "title": "Hẹn ở hai đầu hồ",
+      "width": 3,
+      "height": 3,
+      "introduction": "Hãy để Sen cạnh lá lily và Bách thủy tiên ở hàng cuối.",
+      "plants": [
+        {
+          "id": "p",
+          "species": "lily_pad",
+          "name": "Lá lily",
+          "quote": "Lên đây, tớ chở bạn qua hồ!",
+          "rules": [
+            {
+              "kind": "north"
+            },
+            {
+              "kind": "supports_plant"
+            }
+          ],
+          "habitat": "pad"
+        },
+        {
+          "id": "h",
+          "species": "hong_mon",
+          "name": "Hồng môn",
+          "quote": "Chào bạn từ trái tim của tớ!",
+          "rules": [
+            {
+              "kind": "on_pad"
+            }
+          ]
+        },
+        {
+          "id": "s",
+          "species": "lotus",
+          "name": "Sen",
+          "quote": "Tớ thích ngắm mây trôi trên mặt nước.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "p"
+            },
+            {
+              "kind": "east"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "b",
+          "species": "bach_thuy_tien",
+          "name": "Bách thủy tiên",
+          "quote": "Gợn sóng nhẹ ru tớ mỗi ngày.",
+          "rules": [
+            {
+              "kind": "south"
+            }
+          ],
+          "habitat": "water"
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 2
+        }
+      ],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [],
+      "shade": [],
+      "worms": [],
+      "id": "sue-04",
+      "chapterId": "sue",
+      "title": "Sắc tím bên bờ",
+      "width": 3,
+      "height": 3,
+      "introduction": "Lan ý muốn đứng giữa hai người bạn.",
+      "plants": [
+        {
+          "id": "p",
+          "species": "lily_pad",
+          "name": "Lá lily",
+          "quote": "Lên đây, tớ chở bạn qua hồ!",
+          "rules": [
+            {
+              "kind": "supports_plant"
+            }
+          ],
+          "habitat": "pad"
+        },
+        {
+          "id": "l",
+          "species": "lan_y",
+          "name": "Lan ý",
+          "quote": "Có chỗ nghỉ yên, tớ sẽ nở hoa.",
+          "rules": [
+            {
+              "kind": "on_pad"
+            },
+            {
+              "kind": "adjacent",
+              "target": "t"
+            }
+          ]
+        },
+        {
+          "id": "t",
+          "species": "hoa_tim",
+          "name": "Hoa tím bờ hồ",
+          "quote": "Gió thổi qua, cả chùm hoa cùng rung.",
+          "rules": [
+            {
+              "kind": "north"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "b",
+          "species": "bach_thuy_tien",
+          "name": "Bách thủy tiên",
+          "quote": "Gợn sóng nhẹ ru tớ mỗi ngày.",
+          "rules": [
+            {
+              "kind": "south"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "h",
+          "species": "hong_mon",
+          "name": "Hồng môn",
+          "quote": "Chào bạn từ trái tim của tớ!",
+          "rules": [
+            {
+              "kind": "west"
+            },
+            {
+              "kind": "adjacent",
+              "target": "l"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 2
+        }
+      ],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [],
+      "shade": [],
+      "worms": [],
+      "id": "sue-05",
+      "chapterId": "sue",
+      "title": "Một góc xanh",
+      "width": 3,
+      "height": 3,
+      "introduction": "Cúc và Sen cùng thích hàng Nam nhưng cần cách nhau.",
+      "plants": [
+        {
+          "id": "p",
+          "species": "lily_pad",
+          "name": "Lá lily",
+          "quote": "Lên đây, tớ chở bạn qua hồ!",
+          "rules": [
+            {
+              "kind": "east"
+            },
+            {
+              "kind": "supports_plant"
+            }
+          ],
+          "habitat": "pad"
+        },
+        {
+          "id": "u",
+          "species": "thanh_tu",
+          "name": "Thanh tú",
+          "quote": "Một bông xanh nhỏ bên bờ nước.",
+          "rules": [
+            {
+              "kind": "on_pad"
+            }
+          ]
+        },
+        {
+          "id": "t",
+          "species": "hoa_tim",
+          "name": "Hoa tím bờ hồ",
+          "quote": "Gió thổi qua, cả chùm hoa cùng rung.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "u"
+            },
+            {
+              "kind": "north"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "s",
+          "species": "lotus",
+          "name": "Sen",
+          "quote": "Tớ thích ngắm mây trôi trên mặt nước.",
+          "rules": [
+            {
+              "kind": "south"
+            },
+            {
+              "kind": "east"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "c",
+          "species": "marsh_marigold",
+          "name": "Cúc vạn thọ đầm lầy",
+          "quote": "Tớ mang chút vàng đến bờ hồ.",
+          "rules": [
+            {
+              "kind": "south"
+            },
+            {
+              "kind": "far",
+              "target": "s",
+              "minDistance": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 2
+        }
+      ],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [],
+      "shade": [
+        {
+          "x": 0,
+          "y": 2
+        }
+      ],
+      "worms": [],
+      "id": "sue-06",
+      "chapterId": "sue",
+      "title": "Bóng mát ven hồ",
+      "width": 4,
+      "height": 3,
+      "introduction": "Xạ can đi nhờ lá còn Cúc nghỉ ở bóng râm.",
+      "plants": [
+        {
+          "id": "p",
+          "species": "lily_pad",
+          "name": "Lá lily",
+          "quote": "Lên đây, tớ chở bạn qua hồ!",
+          "rules": [
+            {
+              "kind": "supports_plant"
+            }
+          ],
+          "habitat": "pad"
+        },
+        {
+          "id": "x",
+          "species": "xa_can",
+          "name": "Xạ can",
+          "quote": "Những chấm cam làm tớ vui cả ngày.",
+          "rules": [
+            {
+              "kind": "on_pad"
+            },
+            {
+              "kind": "adjacent",
+              "target": "b"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "species": "bach_thuy_tien",
+          "name": "Bách thủy tiên",
+          "quote": "Gợn sóng nhẹ ru tớ mỗi ngày.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "p"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "t",
+          "species": "hoa_tim",
+          "name": "Hoa tím bờ hồ",
+          "quote": "Gió thổi qua, cả chùm hoa cùng rung.",
+          "rules": [
+            {
+              "kind": "north"
+            },
+            {
+              "kind": "far",
+              "target": "s",
+              "minDistance": 2
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "s",
+          "species": "lotus",
+          "name": "Sen",
+          "quote": "Tớ thích ngắm mây trôi trên mặt nước.",
+          "rules": [
+            {
+              "kind": "east"
+            },
+            {
+              "kind": "south"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "c",
+          "species": "marsh_marigold",
+          "name": "Cúc vạn thọ đầm lầy",
+          "quote": "Tớ mang chút vàng đến bờ hồ.",
+          "rules": [
+            {
+              "kind": "west"
+            },
+            {
+              "kind": "shade"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 2
+        }
+      ],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [],
+      "shade": [
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "worms": [],
+      "id": "sue-07",
+      "chapterId": "sue",
+      "title": "Hai chiếc lá",
+      "width": 4,
+      "height": 3,
+      "introduction": "Hai chiếc nơ giúp phân biệt những lá lily thích hai hàng khác nhau.",
+      "plants": [
+        {
+          "id": "p1",
+          "species": "lily_pad",
+          "name": "Lá lily nơ xanh",
+          "quote": "Lên đây, tớ chở bạn qua hồ!",
+          "rules": [
+            {
+              "kind": "north"
+            },
+            {
+              "kind": "supports_plant"
+            }
+          ],
+          "habitat": "pad",
+          "accessory": "green-bow"
+        },
+        {
+          "id": "p2",
+          "species": "lily_pad",
+          "name": "Lá lily nơ hồng",
+          "quote": "Lên đây, tớ chở bạn qua hồ!",
+          "rules": [
+            {
+              "kind": "south"
+            },
+            {
+              "kind": "supports_plant"
+            }
+          ],
+          "habitat": "pad",
+          "accessory": "pink-bow"
+        },
+        {
+          "id": "h",
+          "species": "hong_mon",
+          "name": "Hồng môn",
+          "quote": "Chào bạn từ trái tim của tớ!",
+          "rules": [
+            {
+              "kind": "on_pad"
+            },
+            {
+              "kind": "north"
+            }
+          ]
+        },
+        {
+          "id": "u",
+          "species": "thanh_tu",
+          "name": "Thanh tú",
+          "quote": "Một bông xanh nhỏ bên bờ nước.",
+          "rules": [
+            {
+              "kind": "on_pad"
+            },
+            {
+              "kind": "south"
+            }
+          ]
+        },
+        {
+          "id": "s",
+          "species": "lotus",
+          "name": "Sen",
+          "quote": "Tớ thích ngắm mây trôi trên mặt nước.",
+          "rules": [
+            {
+              "kind": "north"
+            },
+            {
+              "kind": "adjacent",
+              "target": "p1"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "b",
+          "species": "bach_thuy_tien",
+          "name": "Bách thủy tiên",
+          "quote": "Gợn sóng nhẹ ru tớ mỗi ngày.",
+          "rules": [
+            {
+              "kind": "east"
+            },
+            {
+              "kind": "far",
+              "target": "s",
+              "minDistance": 2
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "l",
+          "species": "lan_y",
+          "name": "Lan ý",
+          "quote": "Có chỗ nghỉ yên, tớ sẽ nở hoa.",
+          "rules": [
+            {
+              "kind": "west"
+            },
+            {
+              "kind": "shade"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 2
+        }
+      ],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "shade": [
+        {
+          "x": 0,
+          "y": 2
+        }
+      ],
+      "worms": [],
+      "id": "sue-08",
+      "chapterId": "sue",
+      "title": "Nắng và bóng lá",
+      "width": 4,
+      "height": 3,
+      "introduction": "Chia chỗ nắng và râm trên bờ, rồi sắp các hoa trên hồ.",
+      "plants": [
+        {
+          "id": "p",
+          "species": "lily_pad",
+          "name": "Lá lily",
+          "quote": "Lên đây, tớ chở bạn qua hồ!",
+          "rules": [
+            {
+              "kind": "supports_plant"
+            }
+          ],
+          "habitat": "pad"
+        },
+        {
+          "id": "l",
+          "species": "lan_y",
+          "name": "Lan ý",
+          "quote": "Có chỗ nghỉ yên, tớ sẽ nở hoa.",
+          "rules": [
+            {
+              "kind": "on_pad"
+            },
+            {
+              "kind": "adjacent",
+              "target": "s"
+            }
+          ]
+        },
+        {
+          "id": "s",
+          "species": "lotus",
+          "name": "Sen",
+          "quote": "Tớ thích ngắm mây trôi trên mặt nước.",
+          "rules": [
+            {
+              "kind": "north"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "b",
+          "species": "bach_thuy_tien",
+          "name": "Bách thủy tiên",
+          "quote": "Gợn sóng nhẹ ru tớ mỗi ngày.",
+          "rules": [
+            {
+              "kind": "east"
+            },
+            {
+              "kind": "adjacent",
+              "target": "s"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "t",
+          "species": "hoa_tim",
+          "name": "Hoa tím bờ hồ",
+          "quote": "Gió thổi qua, cả chùm hoa cùng rung.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "b"
+            },
+            {
+              "kind": "far",
+              "target": "c",
+              "minDistance": 3
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "c",
+          "species": "marsh_marigold",
+          "name": "Cúc vạn thọ đầm lầy",
+          "quote": "Tớ mang chút vàng đến bờ hồ.",
+          "rules": [
+            {
+              "kind": "shade"
+            }
+          ]
+        },
+        {
+          "id": "h",
+          "species": "hong_mon",
+          "name": "Hồng môn",
+          "quote": "Chào bạn từ trái tim của tớ!",
+          "rules": [
+            {
+              "kind": "sun"
+            }
+          ]
+        },
+        {
+          "id": "x",
+          "species": "xa_can",
+          "name": "Xạ can",
+          "quote": "Những chấm cam làm tớ vui cả ngày.",
+          "rules": [
+            {
+              "kind": "south"
+            },
+            {
+              "kind": "adjacent",
+              "target": "c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 2
+        }
+      ],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [
+        {
+          "x": 3,
+          "y": 2
+        }
+      ],
+      "shade": [
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "worms": [],
+      "id": "sue-09",
+      "chapterId": "sue",
+      "title": "Hai chuyến đò",
+      "width": 4,
+      "height": 3,
+      "introduction": "Đưa hai bạn qua hồ trong khi giữ Sen và Bách thủy tiên cách nhau.",
+      "plants": [
+        {
+          "id": "p1",
+          "species": "lily_pad",
+          "name": "Lá lily nơ xanh",
+          "quote": "Lên đây, tớ chở bạn qua hồ!",
+          "rules": [
+            {
+              "kind": "north"
+            },
+            {
+              "kind": "supports_plant"
+            }
+          ],
+          "habitat": "pad",
+          "accessory": "green-bow"
+        },
+        {
+          "id": "p2",
+          "species": "lily_pad",
+          "name": "Lá lily nơ hồng",
+          "quote": "Lên đây, tớ chở bạn qua hồ!",
+          "rules": [
+            {
+              "kind": "south"
+            },
+            {
+              "kind": "supports_plant"
+            }
+          ],
+          "habitat": "pad",
+          "accessory": "pink-bow"
+        },
+        {
+          "id": "l",
+          "species": "lan_y",
+          "name": "Lan ý",
+          "quote": "Có chỗ nghỉ yên, tớ sẽ nở hoa.",
+          "rules": [
+            {
+              "kind": "on_pad"
+            },
+            {
+              "kind": "north"
+            }
+          ]
+        },
+        {
+          "id": "x",
+          "species": "xa_can",
+          "name": "Xạ can",
+          "quote": "Những chấm cam làm tớ vui cả ngày.",
+          "rules": [
+            {
+              "kind": "on_pad"
+            },
+            {
+              "kind": "south"
+            }
+          ]
+        },
+        {
+          "id": "s",
+          "species": "lotus",
+          "name": "Sen",
+          "quote": "Tớ thích ngắm mây trôi trên mặt nước.",
+          "rules": [
+            {
+              "kind": "adjacent",
+              "target": "p1"
+            },
+            {
+              "kind": "far",
+              "target": "b",
+              "minDistance": 2
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "b",
+          "species": "bach_thuy_tien",
+          "name": "Bách thủy tiên",
+          "quote": "Gợn sóng nhẹ ru tớ mỗi ngày.",
+          "rules": [
+            {
+              "kind": "east"
+            },
+            {
+              "kind": "adjacent",
+              "target": "u"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "t",
+          "species": "hoa_tim",
+          "name": "Hoa tím bờ hồ",
+          "quote": "Gió thổi qua, cả chùm hoa cùng rung.",
+          "rules": [
+            {
+              "kind": "north"
+            },
+            {
+              "kind": "adjacent",
+              "target": "l"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "h",
+          "species": "hong_mon",
+          "name": "Hồng môn",
+          "quote": "Chào bạn từ trái tim của tớ!",
+          "rules": [
+            {
+              "kind": "west"
+            },
+            {
+              "kind": "shade"
+            }
+          ]
+        },
+        {
+          "id": "u",
+          "species": "thanh_tu",
+          "name": "Thanh tú",
+          "quote": "Một bông xanh nhỏ bên bờ nước.",
+          "rules": [
+            {
+              "kind": "sun"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "water": [
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 2
+        }
+      ],
+      "fertilizer": [],
+      "rocks": [],
+      "sun": [
+        {
+          "x": 1,
+          "y": 2
+        }
+      ],
+      "shade": [
+        {
+          "x": 0,
+          "y": 2
+        }
+      ],
+      "worms": [],
+      "id": "sue-10",
+      "chapterId": "sue",
+      "title": "Ngày hội hồ Sue",
+      "width": 4,
+      "height": 3,
+      "introduction": "Tìm chỗ nghỉ cho cả chín bạn của Sue.",
+      "plants": [
+        {
+          "id": "p",
+          "species": "lily_pad",
+          "name": "Lá lily",
+          "quote": "Lên đây, tớ chở bạn qua hồ!",
+          "rules": [
+            {
+              "kind": "supports_plant"
+            },
+            {
+              "kind": "adjacent",
+              "target": "t"
+            }
+          ],
+          "habitat": "pad"
+        },
+        {
+          "id": "l",
+          "species": "lan_y",
+          "name": "Lan ý",
+          "quote": "Có chỗ nghỉ yên, tớ sẽ nở hoa.",
+          "rules": [
+            {
+              "kind": "on_pad"
+            },
+            {
+              "kind": "adjacent",
+              "target": "s"
+            }
+          ]
+        },
+        {
+          "id": "s",
+          "species": "lotus",
+          "name": "Sen",
+          "quote": "Tớ thích ngắm mây trôi trên mặt nước.",
+          "rules": [
+            {
+              "kind": "north"
+            },
+            {
+              "kind": "adjacent",
+              "target": "b"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "b",
+          "species": "bach_thuy_tien",
+          "name": "Bách thủy tiên",
+          "quote": "Gợn sóng nhẹ ru tớ mỗi ngày.",
+          "rules": [
+            {
+              "kind": "north"
+            },
+            {
+              "kind": "east"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "t",
+          "species": "hoa_tim",
+          "name": "Hoa tím bờ hồ",
+          "quote": "Gió thổi qua, cả chùm hoa cùng rung.",
+          "rules": [
+            {
+              "kind": "east"
+            },
+            {
+              "kind": "adjacent",
+              "target": "b"
+            }
+          ],
+          "habitat": "water"
+        },
+        {
+          "id": "h",
+          "species": "hong_mon",
+          "name": "Hồng môn",
+          "quote": "Chào bạn từ trái tim của tớ!",
+          "rules": [
+            {
+              "kind": "west"
+            },
+            {
+              "kind": "north"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "species": "marsh_marigold",
+          "name": "Cúc vạn thọ đầm lầy",
+          "quote": "Tớ mang chút vàng đến bờ hồ.",
+          "rules": [
+            {
+              "kind": "shade"
+            }
+          ]
+        },
+        {
+          "id": "u",
+          "species": "thanh_tu",
+          "name": "Thanh tú",
+          "quote": "Một bông xanh nhỏ bên bờ nước.",
+          "rules": [
+            {
+              "kind": "sun"
+            }
+          ]
+        },
+        {
+          "id": "x",
+          "species": "xa_can",
+          "name": "Xạ can",
+          "quote": "Những chấm cam làm tớ vui cả ngày.",
+          "rules": [
+            {
+              "kind": "west"
+            },
+            {
+              "kind": "adjacent",
+              "target": "c"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Waiting plant shows its minimum without earning nutrient points
+Plain grass is 0/3; diagonal fertilizer neighbour is 1/3 and cannot satisfy 2/3
+Worm edge plus neighbouring fertilizer supplies 3/3 and exceeds a 2/3 minimum
+Fertilizer itself accepts the plant and supplies 3/3 while retaining dark soil
+A blocked water drop preserves the plant on fertilizer
+1/3 earns one objective; a plant without a nutrient requirement retains its original rule
+1920x1080: meter fits; horizontal, vertical and 2x2 water joins have no shoreline or grass seam
+1024x768: meter fits; horizontal, vertical and 2x2 water joins have no shoreline or grass seam
+2560x1080: meter fits; horizontal, vertical and 2x2 water joins have no shoreline or grass seam
+Dragging keeps water grid borders hidden and Escape preserves placement
+A 3/3 nutrient request is supported and scores once
+L-shaped water shares its two joins without filling the missing cell
+Diagonal-only water cells remain separate

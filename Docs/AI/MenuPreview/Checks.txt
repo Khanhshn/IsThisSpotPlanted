@@ -1,0 +1,8 @@
+1920x1080: home, settings, all actions inside viewport; Escape returns home
+1024x768: home, settings, all actions inside viewport; Escape returns home
+2560x1080: home, settings, all actions inside viewport; Escape returns home
+Tabs retain drafts; Back discards unconfirmed changes
+Confirm applies audio volume and persists preferences
+Video dropdown applies selected frame limit
+Cancel reset and menu navigation preserve progress and board
+Credits, help, keyboard Back and Play navigation work

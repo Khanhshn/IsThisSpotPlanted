@@ -1,0 +1,99 @@
+.game-viewport { position: absolute; left: 0; right: 0; top: 0; bottom: 0; overflow: hidden; background-color: #ffe6b3; }
+.garden-backdrop { position: absolute; left: 0; right: 0; top: 0; bottom: 0; -unity-background-scale-mode: scale-and-crop; }
+.gameplay-screen { position: absolute; width: 1600px; height: 900px; color: #3d3b58; -unity-font-definition: url("Fonts/Itim-Regular.ttf"); }
+.gameplay-screen .header { position: absolute; top: 25px; left: 30px; right: 30px; height: 55px; margin: 0; }
+.gameplay-screen .game-navigation { flex-direction: row; align-items: center; }
+.gameplay-screen .button { -unity-font-definition: url("Fonts/Itim-Regular.ttf"); font-size: 21px; background-color: #ffe9bb; color: #3d3b58; border-color: #3d3b58; border-width: 3px; border-radius: 7px; padding: 5px 13px; margin: 0 0 0 9px; -unity-font-style: normal; }
+.gameplay-screen .button:hover, .gameplay-screen .button:focus { background-color: #77aa91; }
+.gameplay-screen #game-menu { background-color: #77aa91; border-radius: 28px; width: 83px; height: 55px; margin-left: 0; }
+.gameplay-screen .level-strip { position: absolute; top: 17px; left: 490px; width: 565px; height: 58px; margin: 0; padding: 5px 20px; background-color: #77aa91; border-color: #3d3b58; border-width: 4px; border-bottom-width: 7px; border-radius: 5px; justify-content: center; rotate: 0.3deg; }
+.gameplay-screen .level-chip { width: 35px; height: 35px; margin: 0 4px; background-color: transparent; border-color: transparent; border-radius: 50%; color: #3d3b58; font-size: 21px; -unity-font-style: normal; }
+.gameplay-screen .level-chip.active { background-color: #ffe6b3; border-color: #3d3b58; border-width: 3px; }
+.gameplay-screen .level-chip:hover { background-color: #b4c89e; }
+.stage-level-title { position: absolute; left: 440px; right: 440px; top: 104px; height: 39px; font-size: 27px; -unity-text-align: middle-center; margin: 0; padding: 0; }
+.pond-hint { position: absolute; left: 370px; right: 370px; top: 139px; height: 26px; margin: 0; font-size: 19px; color: #3b6158; -unity-text-align: middle-center; }
+.floating-pad { position: absolute; bottom: 0; left: 1px; margin-bottom: 0; }
+.pad-passenger { position: absolute; bottom: 33px; left: 11px; margin-bottom: 0; }
+.pad-handle { position: absolute; left: 15px; right: 15px; bottom: 2px; height: 31px; border-radius: 19px; }
+.pad-handle.empty-pad { height: 60px; }
+.pad-handle:hover { background-color: rgba(255,240,186,.18); }
+.water-drop-cue { display: none; position: absolute; left: 3px; right: 3px; top: 3px; bottom: 3px; border-width: 1px; border-color: #f7ebbd; border-radius: 9px; background-color: rgba(255,240,186,.13); }
+.water-landing .water-drop-cue { display: flex; }
+.gameplay-screen .garden-area { position: absolute; left: 420px; right: 420px; top: 153px; height: 500px; min-height: 0; background-color: transparent; border-width: 0; border-radius: 0; padding: 0; align-items: center; justify-content: center; }
+.gameplay-screen .board { position: relative; border-width: 0; background-color: transparent; border-radius: 0; overflow: visible; }
+.gameplay-screen .garden-lawn { position: absolute; left: 24px; right: 24px; top: 24px; bottom: 24px; background-color: #a6be84; }
+.gameplay-screen .cell, .gameplay-screen .cell:hover, .gameplay-screen .cell.selected, .gameplay-screen .cell.target, .gameplay-screen .cell.layer { align-items: center; justify-content: center; background-color: transparent; border-width: 1px; border-color: transparent; border-radius: 9px; overflow: visible; }
+.gameplay-screen .board.is-dragging .cell { border-color: rgba(61,59,88,.32); }
+.gameplay-screen .board.is-dragging .cell.drop-target { border-color: #4c796d; background-color: rgba(255,240,186,.14); }
+.gameplay-screen .board.is-dragging .cell.rocks.drop-target, .gameplay-screen .board.is-dragging .cell.water.drop-target { border-color: #b66267; }
+.gameplay-screen .board.is-dragging .cell.water, .gameplay-screen .board.is-dragging .cell.water.drop-target { border-color: transparent; }
+.gameplay-screen .cell.water { border-width: 0; }
+.gameplay-screen .board.is-dragging .cell.sun, .gameplay-screen .board.is-dragging .cell.shade { border-color: transparent; }
+.gameplay-screen .board.is-dragging .cell.sun.drop-target, .gameplay-screen .board.is-dragging .cell.shade.drop-target { background-color: transparent; border-color: transparent; }
+.gameplay-screen .light-drop-cue { display: none; position: absolute; left: 38%; right: 38%; bottom: 7px; height: 3px; border-radius: 2px; background-color: #4c796d; }
+.gameplay-screen .board.is-dragging .drop-target .light-drop-cue { display: flex; }
+.gameplay-screen .board.is-dragging .light-region { border-width: 1px; border-color: rgba(61,59,88,.32); }
+.gameplay-screen .board.is-dragging .light-region.join-north { border-top-color: transparent; }
+.gameplay-screen .board.is-dragging .light-region.join-east { border-right-color: transparent; }
+.gameplay-screen .board.is-dragging .light-region.join-south { border-bottom-color: transparent; }
+.gameplay-screen .board.is-dragging .light-region.join-west { border-left-color: transparent; }
+.gameplay-screen .tray { position: absolute; top: 200px; width: 210px; height: 450px; min-width: 0; flex-grow: 0; padding: 0; margin: 0; background-color: transparent; border-width: 0; border-radius: 0; align-items: center; }
+.gameplay-screen .waiting-left { left: 230px; }
+.gameplay-screen .waiting-right { right: 230px; }
+.gameplay-screen .plant-card { width: 165px; height: 145px; justify-content: flex-start; border-width: 0; background-color: transparent; margin: 0 0 1px; padding: 0; overflow: visible; }
+.gameplay-screen .plant-card:hover { background-color: rgba(255,239,192,.5); }
+.gameplay-screen .plant-card.selected { border-width: 0; background-color: transparent; }
+.gameplay-screen .pond-waiting { left: 520px; width: 560px; }
+.pond-waiting-row { flex-direction: row; justify-content: center; }
+.pond-waiting-spot { width: 106px; height: 101px; position: relative; }
+.pond-waiting-mark { position: absolute; left: 14px; right: 14px; bottom: 9px; height: 35px; border-radius: 19px 15px 16px 20px; background-color: rgba(226,221,166,.4); }
+.gameplay-screen .pond-waiting .plant-card { width: 106px; margin: 0; flex-shrink: 0; }
+.gameplay-screen .pond-waiting .plant-card:hover { background-color: transparent; }
+.pond-waiting-spot:hover .pond-waiting-mark { background-color: rgba(238,228,173,.64); }
+.gameplay-screen .footer { position: absolute; left: 35px; right: 35px; bottom: 27px; height: 230px; margin: 0; }
+.gameplay-screen .inspector { position: absolute; left: 0; bottom: 0; width: 435px; height: 230px; margin: 0; padding: 9px 18px 12px; background-color: #adbf98; border-color: #3d3b58; border-width: 5px; border-right-width: 8px; border-bottom-width: 8px; border-radius: 8px; rotate: -3deg; }
+.gameplay-screen .inspector-top { height: 39px; }
+.gameplay-screen .nutrition-meter { position: absolute; right: 0; top: 0; width: 168px; height: 40px; }
+.gameplay-screen .nutrition-caption { font-size: 12px; height: 17px; margin: 0; padding: 0; color: #53684e; -unity-text-align: middle-right; }
+.gameplay-screen .nutrition-points { flex-direction: row; justify-content: flex-end; align-items: center; height: 20px; }
+.gameplay-screen .nutrition-point { width: 18px; height: 10px; margin: 0 3px 0 0; border-radius: 4px; background-color: #d3ddc0; border-width: 1px; border-color: #8b9c79; }
+.gameplay-screen .nutrition-point.filled { background-color: #54866c; border-color: #45654e; }
+.gameplay-screen .nutrition-point.required { border-width: 2px; border-color: #3d3b58; }
+.gameplay-screen .nutrition-value { width: 34px; height: 21px; font-size: 17px; margin: 0; padding: 0; -unity-text-align: middle-right; }
+.gameplay-screen .plant-name { font-size: 31px; -unity-font-style: normal; }
+.gameplay-screen .plant-name.accessory-name { font-size: 25px; }
+.gameplay-screen .quote { font-size: 15px; margin: 3px 0 9px; color: #53684e; -unity-font-style: normal; }
+.gameplay-screen .requests { min-height: 20px; background-color: #c6d5b1; border-radius: 6px; padding: 9px 8px; }
+.gameplay-screen .requirement { background-color: transparent; border-color: transparent; border-width: 0; border-radius: 0; margin: 0 0 5px; padding: 4px 5px; font-size: 20px; color: #3d3b58; }
+.gameplay-screen .requirement.happy { color: #3e6751; background-color: rgba(238,231,175,.4); }
+.gameplay-screen .requirement.unhappy { background-color: rgba(213,139,112,.2); }
+.gameplay-screen .notebook { position: absolute; right: 10px; bottom: -3px; width: 315px; height: 265px; padding: 24px 22px 12px; margin: 0; border-color: #3d3b58; border-width: 5px; border-right-width: 8px; border-bottom-width: 9px; border-radius: 9px; background-color: #d3d1a6; rotate: 4deg; }
+.gameplay-screen .book-ring { width: 10px; height: 32px; border-width: 3px; border-color: #3d3b58; border-radius: 12px; background-color: #ffe6b3; }
+.gameplay-screen .book-heading { font-size: 25px; -unity-font-style: normal; margin-bottom: 14px; }
+.gameplay-screen .book-progress { height: 42px; margin: 25px 9px 0; background-color: #eee1b3; border-color: #ffeac3; border-width: 5px; border-radius: 8px; overflow: visible; }
+.gameplay-screen .book-progress-fill { position: absolute; left: 0; top: 0; bottom: 0; height: auto; background-color: #90b58c; border-radius: 3px; }
+.gameplay-screen .progress-count { position: absolute; left: 0; right: 0; top: 0; bottom: 0; font-size: 24px; -unity-text-align: middle-center; -unity-font-style: bold; }
+.gameplay-screen .progress-sticker { position: absolute; width: 47px; height: 47px; top: -7px; }
+.gameplay-screen .sticker-leaf { left: -24px; rotate: -15deg; }
+.gameplay-screen .sticker-star { right: -23px; rotate: 12deg; }
+.gameplay-screen .notebook .button { font-size: 27px; padding: 3px 8px; min-height: 42px; margin: 0; }
+.plant-shadow { position: absolute; left: 27%; right: 27%; height: 7%; bottom: 7%; border-radius: 50%; background-color: #6b6a63; }
+.plant-reaction-cue { position: absolute; top: -3px; right: 1px; font-size: 30px; color: #d99c45; -unity-font-style: bold; opacity: 0; }
+.drag-ghost { width: 146px; height: 146px; background-color: transparent; border-width: 0; border-radius: 0; opacity: 1; }
+.gameplay-screen .book-silver-mark { position: absolute; left: 33.333%; top: -4px; bottom: -4px; width: 2px; background-color: #8b98a4; }
+.result-overlay { position: absolute; left: 0; right: 0; top: 0; bottom: 0; -unity-font-definition: url("Fonts/Itim-Regular.ttf"); color: #3d3b58; }
+.result-wash { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-color: rgba(255,229,179,.86); }
+.result-stage { position: absolute; width: 1600px; height: 900px; }
+.result-star { position: absolute; left: 700px; top: 60px; width: 200px; height: 210px; }
+.result-score { position: absolute; left: 660px; top: 256px; width: 280px; height: 54px; border-color: #3d3b58; border-width: 5px; border-bottom-width: 8px; border-radius: 10px; background-color: #efdab0; rotate: -4deg; }
+.result-score-fill { position: absolute; left: 0; top: 0; bottom: 0; background-color: #77aa91; border-radius: 4px; }
+.result-score-count { position: absolute; left: 0; right: 0; top: -1px; bottom: 0; font-size: 31px; -unity-font-style: bold; -unity-text-align: middle-center; margin: 0; padding: 0; }
+.result-score-sticker { position: absolute; left: -23px; top: -15px; width: 50px; height: 50px; rotate: -8deg; }
+.result-title, .result-title-shadow { position: absolute; left: 350px; top: 317px; width: 900px; height: 115px; margin: 0; padding: 0; font-size: 76px; -unity-font-definition: url("Fonts/Baloo2-ExtraBold.ttf"); -unity-text-align: middle-center; -unity-text-outline-color: #3d3b58; -unity-text-outline-width: 4px; color: #ffe8b7; }
+.result-title-shadow { translate: 0 8px; color: #a49379; -unity-text-outline-color: #a49379; }
+.result-stage.perfect .result-title { color: #ffb400; }
+.result-rating { position: absolute; left: 500px; right: 500px; top: 438px; height: 29px; margin: 0; padding: 0; font-size: 20px; -unity-text-align: middle-center; color: #687c7f; }
+.result-stage.perfect .result-rating { color: #a67622; }
+.result-actions { position: absolute; left: 450px; right: 450px; top: 490px; align-items: center; }
+.result-actions > .paper-button { min-width: 210px; min-height: 60px; font-size: 34px; margin: 0 0 25px; padding: 4px 20px 8px; }
+

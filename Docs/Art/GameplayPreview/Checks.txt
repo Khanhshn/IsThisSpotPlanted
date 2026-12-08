@@ -1,0 +1,11 @@
+1920x1080: widest grid, both waiting zones and notebook fit
+1024x768: widest grid, both waiting zones and notebook fit
+2560x1080: widest grid, both waiting zones and notebook fit
+Waiting plants blink on the live unscaled animation clock
+Dragged pose and valid-but-unsatisfied drop reaction work
+Blocked drop preserves placement and gives a short rejection reaction
+Satisfied drop celebrates once, settles and keeps its happy face
+A new neighbour updates the reaction of a previously happy plant
+Dragging back to the right waiting zone removes the plant
+Escape restores the picked-up plant without changing the board
+Animation opt-out holds the sprite still
