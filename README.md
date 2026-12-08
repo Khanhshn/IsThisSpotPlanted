@@ -1,4 +1,4 @@
-# Vườn có chỗ chưa? — GardenPuzzle
+# IS THIS SPOT PLANTED?
 
 Bản thử game puzzle 2D bằng Unity **6000.4.7f1**, chơi trên PC bằng chuột.
 
